@@ -10,6 +10,9 @@
   - [Ejercicio?](paginaNoCreada)
   - [Viajes?](paginaNoCreada)
 ## Recetas
+- [Videos]
+  1. [Pre-elaboracion](ListPage)
+  2. [Elaboracion](YoutubeList)
 - [Por país](paginaNoCreada) (Española, italiana, japonesa, ...)
 - [Por materia principal](paginaNoCreada) (carne, pescado, verduras, ...)
 - [por estilo de cocinado](paginaNoCreada) (vegetariano, vegano, ...)
