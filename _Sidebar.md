@@ -10,7 +10,7 @@
   - [Ejercicio?](paginaNoCreada)
   - [Viajes?](paginaNoCreada)
 ## Recetas
-- [Videos](Explicacion)
+- [Videos](https://github.com/LuigiLopezIglesias/twin_brother/wiki/Videos)
   1. [Pre-elaboracion](ListPage)
   2. [Elaboracion](YoutubeList)
 - [Por país](paginaNoCreada) (Española, italiana, japonesa, ...)
