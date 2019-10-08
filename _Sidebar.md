@@ -1,6 +1,6 @@
 # Twins Brothers
 ## Materiales
-- [Cámara](paginaNoCreada)
+- [Iluminación](https://github.com/LuigiLopezIglesias/twin_brother/wiki/Iluminacion)
 - [Localizaciones](paginaNoCreada)
 - [Sonido](paginaNoCreada)
 ## Canal youtube
